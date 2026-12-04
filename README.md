@@ -1,96 +1,170 @@
+
 # Carlos Santander Díaz
 
-## Digital Designer • WordPress Ecosystem Developer
+## Digital Product Designer • Software Architect • Learning Technology Developer
 
-Building reusable digital ecosystems through design, automation and data visualization.
+Designing reusable digital ecosystems that transform ideas into scalable platforms.
 
 ---
 
 # About Me
 
-I am a Digital Designer focused on creating reusable digital ecosystems that improve institutional processes through software, automation and data visualization.
+I design modular software ecosystems that combine **design, software engineering, automation, and knowledge visualization** to solve real institutional challenges.
 
-My work combines design thinking with software development to create scalable, maintainable and reusable solutions.
+My work focuses on building reusable platforms rather than isolated applications, allowing organizations to evolve their digital solutions while reducing maintenance and increasing long-term sustainability.
 
-## Areas of Focus
+I believe software should be:
 
-- Digital Product Design
-- WordPress Ecosystem Development
-- Automation Workflows
-- Data Visualization
-- Knowledge Visualization
-- AI-assisted Workflows
-
----
-
-# Nexus Ecosystem
-
-The Nexus Ecosystem is a collection of reusable frameworks, themes, plugins and automation tools designed to accelerate the development of digital solutions.
-
-Each component solves a specific problem while remaining modular, maintainable and reusable across projects.
-
-Current repositories include:
-
-- 🧩 Nexus Theme
-- 📊 OIID Explorer
-- 🔄 OIID CSV to JSON
+- Modular
+- Reusable
+- Maintainable
+- Data-driven
+- Human-centered
 
 ---
 
-# Featured Projects
+# Current Projects
 
-## 🧩 Nexus Theme
+## 🎓 SceneLearn
 
-A lightweight WordPress framework focused on reusable layouts, Elementor compatibility and modular architecture.
+**Reusable Learning Experience Runtime**
+
+SceneLearn is a modular runtime designed to execute interactive learning experiences through reusable **Experience Packages**.
+
+Key features include:
+
+- Event-driven architecture
+- JSON-based Experience Packages
+- Interactive hotspots
+- Guided learning workflows
+- Assessment engine
+- Learning analytics
+- Moodle integration
+- SCORM-ready architecture
+
+**Current Status**
+
+Release Candidate (v0.1 RC1)
+
+---
+
+## 🧩 Nexus Ecosystem
+
+A collection of reusable frameworks, themes, plugins and services designed for institutional digital transformation.
+
+The ecosystem follows a modular architecture where each component can evolve independently while remaining interoperable.
+
+Projects include:
+
+- Nexus UI Framework
+- Nexus Theme
+- OIID Explorer
+- OIID CSV to JSON
+- Knowledge Visualization Components
+- Institutional Dashboards
+
+---
+
+# Featured Repositories
+
+## 🎓 SceneLearn
+
+Interactive Learning Runtime built around reusable Experience Packages.
+
+---
 
 ## 📊 OIID Explorer
 
-Interactive knowledge visualization plugin that transforms institutional JSON datasets into dashboards and visual analytics.
+WordPress plugin that transforms institutional knowledge stored in JSON into searchable dashboards and visual analytics.
+
+---
+
+## 🎨 Nexus Theme
+
+A modular WordPress framework focused on reusable layouts, performance and maintainability.
+
+---
 
 ## 🔄 OIID CSV to JSON
 
-Utility that automates the transformation of CSV datasets into optimized JSON files for visualization projects.
-
-## 🎬 After Effects Automation
-
-Custom automation scripts developed to accelerate educational audiovisual production through Adobe After Effects workflows.
+Automation tool that transforms CSV datasets into optimized JSON structures for visualization platforms.
 
 ---
 
-# Technologies
+## 🎬 Adobe Automation
+
+Custom scripting and workflow automation for Adobe After Effects, accelerating educational audiovisual production.
+
+---
+
+# Technical Focus
+
+### Software Architecture
+
+- Modular Systems
+- Event-driven Applications
+- Component-based Design
+- Runtime Architecture
+
+### Web Technologies
+
+- JavaScript (ES Modules)
+- PHP
+- HTML5
+- CSS3
+
+### Platforms
 
 - WordPress
-- PHP
-- JavaScript
-- HTML
-- CSS
-- Git
-- Chart.js
-- Google Apps Script
-- Adobe After Effects
+- Moodle
 - Unity
 
+### Data & Visualization
+
+- Chart.js
+- Google Apps Script
+- JSON Data Pipelines
+
+### Development
+
+- Git
+- GitHub
+- AI-assisted Development
+- Software Documentation
+
 ---
 
-# Current Focus
+# Research Interests
 
-- Nexus Ecosystem
-- WordPress Framework Development
-- Digital Process Automation
-- Institutional Dashboards
-- AI-assisted Workflows
+- Learning Technologies
+- Knowledge Visualization
+- Digital Transformation
+- Reusable Software Architectures
+- Educational Innovation
+- Human-Centered Design
+- AI-assisted Engineering
 
 ---
 
-# Roadmap
+# Current Roadmap
 
-Current evolution of the Nexus Ecosystem.
+## SceneLearn
+
+- ✅ Runtime Architecture
+- ✅ Experience Package Model
+- ✅ Assessment Engine
+- ✅ Moodle Integration
+- 🚧 SCORM Packaging
+- 🚧 Experience Builder
+- 🚧 Learning Analytics Dashboard
+
+## Nexus Ecosystem
 
 - ✅ Nexus Theme
 - ✅ OIID Explorer
 - ✅ OIID CSV to JSON
-- 🚧 Nexus Framework
-- 🚧 Nexus Components
+- 🚧 Nexus UI Framework
+- 🚧 Design System
 - 🚧 Documentation Portal
 
 ---
@@ -99,13 +173,19 @@ Current evolution of the Nexus Ecosystem.
 
 > **Design once. Reuse everywhere. Build ecosystems, not isolated solutions.**
 
-I believe digital solutions should be modular, reusable and maintainable.
+Technology should empower people—not increase complexity.
 
-Rather than creating isolated applications, I design ecosystems where themes, plugins and automation tools evolve independently while working together as a unified platform.
+My goal is to create software platforms that remain understandable, extensible and sustainable over time.
+
+Every project I build is conceived as part of a larger ecosystem.
 
 ---
 
-## Let's Connect
+# Let's Connect
 
 - GitHub
 - LinkedIn
+
+---
+
+*"Great software is not measured by the number of features it contains, but by how many future solutions it enables."*
