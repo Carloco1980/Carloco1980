@@ -1,26 +1,24 @@
-
 <p align="center">
-  <img src="assets/logo.svg" width="170" alt="Carlos Santander Díaz">
+  <img src="assets/logo.svg" width="150" alt="Carlos Santander Díaz">
 </p>
 
 <h1 align="center">Carlos Santander Díaz</h1>
 
 <p align="center">
-  <strong>Learning Technology Architect</strong><br>
-  Educational Experience Designer
+<strong>Learning Technology Architect</strong> • Educational Experience Designer
 </p>
 
 <p align="center">
-Designing the future of learning through reusable digital ecosystems.
+Designing reusable digital ecosystems for higher education.
 </p>
 
 ---
 
-# <img src="assets/logo.svg" width="22"> About
+# <img src="assets/logo.svg" width="22"> Mission
 
 I design reusable digital ecosystems that combine educational design, software architecture and artificial intelligence to create scalable solutions for higher education.
 
-My work focuses on transforming complex institutional challenges into sustainable platforms that evolve over time through modular architecture, reusable components and human-centered design.
+My mission is to transform institutional challenges into sustainable digital platforms that improve learning, knowledge management and innovation through modular and reusable architectures.
 
 > **Design once. Reuse everywhere. Build ecosystems, not isolated solutions.**
 
@@ -28,15 +26,15 @@ My work focuses on transforming complex institutional challenges into sustainabl
 
 # <img src="assets/logo.svg" width="22"> Nexus Ecosystem
 
-The **Nexus Ecosystem** is an architectural vision that connects reusable frameworks, platforms and services into a single digital environment for higher education.
+The **Nexus Ecosystem** is an architectural vision that connects reusable platforms, frameworks and services into a unified digital environment for higher education.
 
 ```text
                      NEXUS ECOSYSTEM
 
-          Learning • Knowledge • AI • Architecture
-                           │
-             Reusable Digital Platforms
-                           │
+         Learning • Knowledge • AI • Architecture
+                          │
+            Reusable Digital Platforms
+                          │
       ┌──────────┬──────────┬──────────┬──────────┐
       │          │          │          │
  SceneLearn   OIID      PROFIID    Nexus UI
@@ -45,17 +43,15 @@ The **Nexus Ecosystem** is an architectural vision that connects reusable framew
  Runtime   Visualization Repository System
 ```
 
-Every component is designed to evolve independently while remaining interoperable as part of a larger ecosystem.
+Every platform is designed to evolve independently while remaining interoperable as part of a larger ecosystem.
 
 ---
 
-# <img src="assets/logo.svg" width="22"> Featured Projects
+# <img src="assets/logo.svg" width="22"> Ecosystem Projects
 
 ## <img src="assets/logo.svg" width="18"> SceneLearn
 
-Reusable Learning Experience Runtime for interactive educational content.
-
-**Highlights**
+Reusable Learning Experience Runtime.
 
 - Experience Package Architecture
 - JSON-driven Runtime
@@ -70,8 +66,6 @@ Reusable Learning Experience Runtime for interactive educational content.
 
 Knowledge visualization platform that transforms institutional information into searchable dashboards and interactive visualizations.
 
-**Highlights**
-
 - Interactive Dashboards
 - Institutional Search
 - Visual Analytics
@@ -81,9 +75,7 @@ Knowledge visualization platform that transforms institutional information into 
 
 ## <img src="assets/logo.svg" width="18"> PROFIID
 
-Institutional repository for educational innovation projects that preserves and communicates teaching knowledge.
-
-**Highlights**
+Institutional repository for educational innovation projects.
 
 - Educational Innovation Repository
 - Academic Portfolio
@@ -94,9 +86,7 @@ Institutional repository for educational innovation projects that preserves and 
 
 ## <img src="assets/logo.svg" width="18"> Nexus UI Framework
 
-Reusable Design System created for educational platforms and modular applications.
-
-**Highlights**
+Reusable Design System for educational platforms.
 
 - Design Tokens
 - Responsive Components
@@ -105,25 +95,27 @@ Reusable Design System created for educational platforms and modular application
 
 ---
 
-# <img src="assets/logo.svg" width="22"> Areas of Expertise
+# <img src="assets/logo.svg" width="22"> Capabilities
 
-- Learning Technologies
+### Educational Technology
+
+- Learning Platforms
 - Educational Experience Design
-- Software Architecture
-- Artificial Intelligence
-- Knowledge Visualization
 - Digital Transformation
-- Human-Centered Design
+- Knowledge Management
 
----
-
-# <img src="assets/logo.svg" width="22"> Technology Stack
-
-### Architecture
+### Software Architecture
 
 - Modular Systems
-- Component-Based Design
-- Event-Driven Applications
+- Event-driven Applications
+- Component-based Design
+- Reusable Platforms
+
+### Artificial Intelligence
+
+- AI-assisted Development
+- Workflow Automation
+- Intelligent Knowledge Systems
 
 ### Development
 
@@ -135,8 +127,8 @@ Reusable Design System created for educational platforms and modular application
 
 ### Platforms
 
-- WordPress
 - Moodle
+- WordPress
 - Unity
 
 ### Data & Visualization
@@ -145,51 +137,27 @@ Reusable Design System created for educational platforms and modular application
 - Chart.js
 - Google Apps Script
 
-### Artificial Intelligence
-
-- OpenAI APIs
-- Workflow Automation
-- AI-assisted Development
-
 ---
 
-# <img src="assets/logo.svg" width="22"> Current Focus
+# <img src="assets/logo.svg" width="22"> Core Principles
 
-Building reusable technologies that empower teaching, learning and institutional innovation.
+✔ Human-centered Design
 
-- SceneLearn
-- Nexus Ecosystem
-- OIID Explorer
-- PROFIID
-- Nexus UI Framework
+✔ Modular by Default
+
+✔ Reusable by Design
+
+✔ Knowledge-driven Development
+
+✔ AI-enhanced Workflows
+
+✔ Long-term Sustainability
 
 ---
 
 # <img src="assets/logo.svg" width="22"> Research Interests
 
-- Learning Technologies
-- Educational Innovation
-- Knowledge Visualization
-- Human-Centered Design
-- Artificial Intelligence
-- Digital Transformation
-- Reusable Software Architectures
-
----
-
-# <img src="assets/logo.svg" width="22"> Design Principles
-
-✔ Human-centered
-
-✔ Modular by default
-
-✔ Reusable by design
-
-✔ Knowledge-driven
-
-✔ AI-enhanced
-
-✔ Built for long-term sustainability
+Learning Technologies • Educational Innovation • Artificial Intelligence • Knowledge Visualization • Human-Centered Design • Software Architecture • Digital Transformation
 
 ---
 
@@ -198,6 +166,8 @@ Building reusable technologies that empower teaching, learning and institutional
 > Technology should empower people—not increase complexity.
 
 I believe digital platforms should not only solve today's challenges but also enable tomorrow's opportunities through reusable architectures, thoughtful design and continuous innovation.
+
+Every project is conceived as part of a larger ecosystem that can evolve over time.
 
 ---
 
@@ -213,5 +183,5 @@ I believe digital platforms should not only solve today's challenges but also en
 </p>
 
 <p align="center">
-<b>Building the future of learning through reusable digital ecosystems.</b>
+<b>Designing reusable digital ecosystems for higher education.</b>
 </p>
