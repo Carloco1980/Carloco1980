@@ -1,115 +1,135 @@
 
-# Carlos Santander Díaz
+<p align="center">
+  <img src="assets/logo.svg" width="170" alt="Carlos Santander Díaz">
+</p>
 
-## Digital Product Designer • Software Architect • Learning Technology Developer
+<h1 align="center">Carlos Santander Díaz</h1>
 
-Designing reusable digital ecosystems that transform ideas into scalable platforms.
+<p align="center">
+  <strong>Learning Technology Architect</strong><br>
+  Educational Experience Designer
+</p>
 
----
-
-# About Me
-
-I design modular software ecosystems that combine **design, software engineering, automation, and knowledge visualization** to solve real institutional challenges.
-
-My work focuses on building reusable platforms rather than isolated applications, allowing organizations to evolve their digital solutions while reducing maintenance and increasing long-term sustainability.
-
-I believe software should be:
-
-- Modular
-- Reusable
-- Maintainable
-- Data-driven
-- Human-centered
+<p align="center">
+Designing the future of learning through reusable digital ecosystems.
+</p>
 
 ---
 
-# Current Projects
+# <img src="assets/logo.svg" width="22"> About
 
-## 🎓 SceneLearn
+I design reusable digital ecosystems that combine educational design, software architecture and artificial intelligence to create scalable solutions for higher education.
 
-**Reusable Learning Experience Runtime**
+My work focuses on transforming complex institutional challenges into sustainable platforms that evolve over time through modular architecture, reusable components and human-centered design.
 
-SceneLearn is a modular runtime designed to execute interactive learning experiences through reusable **Experience Packages**.
-
-Key features include:
-
-- Event-driven architecture
-- JSON-based Experience Packages
-- Interactive hotspots
-- Guided learning workflows
-- Assessment engine
-- Learning analytics
-- Moodle integration
-- SCORM-ready architecture
-
-**Current Status**
-
-Release Candidate (v0.1 RC1)
+> **Design once. Reuse everywhere. Build ecosystems, not isolated solutions.**
 
 ---
 
-## 🧩 Nexus Ecosystem
+# <img src="assets/logo.svg" width="22"> Nexus Ecosystem
 
-A collection of reusable frameworks, themes, plugins and services designed for institutional digital transformation.
+The **Nexus Ecosystem** is an architectural vision that connects reusable frameworks, platforms and services into a single digital environment for higher education.
 
-The ecosystem follows a modular architecture where each component can evolve independently while remaining interoperable.
+```text
+                     NEXUS ECOSYSTEM
 
-Projects include:
+          Learning • Knowledge • AI • Architecture
+                           │
+             Reusable Digital Platforms
+                           │
+      ┌──────────┬──────────┬──────────┬──────────┐
+      │          │          │          │
+ SceneLearn   OIID      PROFIID    Nexus UI
+      │          │          │          │
+ Learning   Knowledge  Innovation  Design
+ Runtime   Visualization Repository System
+```
 
-- Nexus UI Framework
-- Nexus Theme
-- OIID Explorer
-- OIID CSV to JSON
-- Knowledge Visualization Components
-- Institutional Dashboards
-
----
-
-# Featured Repositories
-
-## 🎓 SceneLearn
-
-Interactive Learning Runtime built around reusable Experience Packages.
+Every component is designed to evolve independently while remaining interoperable as part of a larger ecosystem.
 
 ---
 
-## 📊 OIID Explorer
+# <img src="assets/logo.svg" width="22"> Featured Projects
 
-WordPress plugin that transforms institutional knowledge stored in JSON into searchable dashboards and visual analytics.
+## <img src="assets/logo.svg" width="18"> SceneLearn
 
----
+Reusable Learning Experience Runtime for interactive educational content.
 
-## 🎨 Nexus Theme
+**Highlights**
 
-A modular WordPress framework focused on reusable layouts, performance and maintainability.
-
----
-
-## 🔄 OIID CSV to JSON
-
-Automation tool that transforms CSV datasets into optimized JSON structures for visualization platforms.
-
----
-
-## 🎬 Adobe Automation
-
-Custom scripting and workflow automation for Adobe After Effects, accelerating educational audiovisual production.
+- Experience Package Architecture
+- JSON-driven Runtime
+- Moodle Integration
+- SCORM-ready Design
+- Assessment Engine
+- Learning Analytics
 
 ---
 
-# Technical Focus
+## <img src="assets/logo.svg" width="18"> OIID Explorer
 
-### Software Architecture
+Knowledge visualization platform that transforms institutional information into searchable dashboards and interactive visualizations.
+
+**Highlights**
+
+- Interactive Dashboards
+- Institutional Search
+- Visual Analytics
+- WordPress Integration
+
+---
+
+## <img src="assets/logo.svg" width="18"> PROFIID
+
+Institutional repository for educational innovation projects that preserves and communicates teaching knowledge.
+
+**Highlights**
+
+- Educational Innovation Repository
+- Academic Portfolio
+- Knowledge Management
+- Institutional Visibility
+
+---
+
+## <img src="assets/logo.svg" width="18"> Nexus UI Framework
+
+Reusable Design System created for educational platforms and modular applications.
+
+**Highlights**
+
+- Design Tokens
+- Responsive Components
+- Accessibility
+- Tailwind-based Architecture
+
+---
+
+# <img src="assets/logo.svg" width="22"> Areas of Expertise
+
+- Learning Technologies
+- Educational Experience Design
+- Software Architecture
+- Artificial Intelligence
+- Knowledge Visualization
+- Digital Transformation
+- Human-Centered Design
+
+---
+
+# <img src="assets/logo.svg" width="22"> Technology Stack
+
+### Architecture
 
 - Modular Systems
-- Event-driven Applications
-- Component-based Design
-- Runtime Architecture
+- Component-Based Design
+- Event-Driven Applications
 
-### Web Technologies
+### Development
 
-- JavaScript (ES Modules)
+- JavaScript
 - PHP
+- Node.js
 - HTML5
 - CSS3
 
@@ -121,71 +141,77 @@ Custom scripting and workflow automation for Adobe After Effects, accelerating e
 
 ### Data & Visualization
 
+- JSON
 - Chart.js
 - Google Apps Script
-- JSON Data Pipelines
 
-### Development
+### Artificial Intelligence
 
-- Git
-- GitHub
+- OpenAI APIs
+- Workflow Automation
 - AI-assisted Development
-- Software Documentation
 
 ---
 
-# Research Interests
+# <img src="assets/logo.svg" width="22"> Current Focus
+
+Building reusable technologies that empower teaching, learning and institutional innovation.
+
+- SceneLearn
+- Nexus Ecosystem
+- OIID Explorer
+- PROFIID
+- Nexus UI Framework
+
+---
+
+# <img src="assets/logo.svg" width="22"> Research Interests
 
 - Learning Technologies
+- Educational Innovation
 - Knowledge Visualization
+- Human-Centered Design
+- Artificial Intelligence
 - Digital Transformation
 - Reusable Software Architectures
-- Educational Innovation
-- Human-Centered Design
-- AI-assisted Engineering
 
 ---
 
-# Current Roadmap
+# <img src="assets/logo.svg" width="22"> Design Principles
 
-## SceneLearn
+✔ Human-centered
 
-- ✅ Runtime Architecture
-- ✅ Experience Package Model
-- ✅ Assessment Engine
-- ✅ Moodle Integration
-- 🚧 SCORM Packaging
-- 🚧 Experience Builder
-- 🚧 Learning Analytics Dashboard
+✔ Modular by default
 
-## Nexus Ecosystem
+✔ Reusable by design
 
-- ✅ Nexus Theme
-- ✅ OIID Explorer
-- ✅ OIID CSV to JSON
-- 🚧 Nexus UI Framework
-- 🚧 Design System
-- 🚧 Documentation Portal
+✔ Knowledge-driven
+
+✔ AI-enhanced
+
+✔ Built for long-term sustainability
 
 ---
 
-# Design Philosophy
+# <img src="assets/logo.svg" width="22"> Philosophy
 
-> **Design once. Reuse everywhere. Build ecosystems, not isolated solutions.**
+> Technology should empower people—not increase complexity.
 
-Technology should empower people—not increase complexity.
-
-My goal is to create software platforms that remain understandable, extensible and sustainable over time.
-
-Every project I build is conceived as part of a larger ecosystem.
+I believe digital platforms should not only solve today's challenges but also enable tomorrow's opportunities through reusable architectures, thoughtful design and continuous innovation.
 
 ---
 
-# Let's Connect
+# <img src="assets/logo.svg" width="22"> Connect
 
-- GitHub
-- LinkedIn
+- 💼 LinkedIn
+- 💻 GitHub
 
 ---
 
-*"Great software is not measured by the number of features it contains, but by how many future solutions it enables."*
+<p align="center">
+  <img src="assets/logo.svg" width="70" alt="Logo">
+</p>
+
+<p align="center">
+<b>Building the future of learning through reusable digital ecosystems.</b>
+</p>
